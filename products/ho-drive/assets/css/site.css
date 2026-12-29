@@ -152,3 +152,52 @@ dialog::backdrop{background:#000e}
 #motion:not(:disabled):hover:after,#motion:focus-visible:after{content:"Ⅱ";position:absolute;bottom:0;right:0;background:#151515;border-radius:50%;width:24px;line-height:24px;color:white;font-size:13px}
 #motion[aria-pressed=false]:not(:disabled):hover:after,#motion[aria-pressed=false]:focus-visible:after{content:"▶"}
 @media(forced-colors:active){h1 span{color:CanvasText}}
+/* HODEX — HO Drive 34 */
+.hero{background:radial-gradient(ellipse at 76% 54%,#1e262b55,transparent 50%),linear-gradient(to bottom,#060606,#0b0b0c)}
+[dir=rtl] .hero{background:radial-gradient(ellipse at 24% 54%,#1e262b55,transparent 50%),linear-gradient(to bottom,#060606,#0b0b0c)}
+.heroInner{grid-template-columns:40% minmax(0,1fr);gap:3%}
+.pitch p{max-width:24em}
+.cockpit{width:100%;margin:0;mask-image:none;position:relative}
+.cockpit:before{content:"";position:absolute;inset:5% 8%;box-shadow:0 12px 100px 24px #d6b77015}
+.screen{display:block;position:relative;padding:clamp(5px,.85vw,14px);border-radius:clamp(12px,1.9vw,32px);width:100%;background:linear-gradient(158deg,#302f2c,#151515 30%,#0d0d0d 64%,#252525);box-shadow:0 0 0 1px #766c586b,inset 0 1px 0 #fff5,0 20px 40px #000c;cursor:zoom-in}
+.display{width:100%;position:static;border-radius:clamp(6px,1.1vw,18px);box-shadow:0 0 0 2px #050505;aspect-ratio:16/9;object-fit:contain;background:#0a0a0a}
+.highlights{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px var(--gap);margin-top:40px;counter-reset:features}
+.highlights article{display:flex;flex-direction:column;position:relative;align-items:flex-start}
+.highlights article:before{counter-increment:features;content:"0" counter(features);font-size:14px;letter-spacing:.15em;color:var(--gold)}
+.highlights h3{font-size:clamp(21px,2vw,30px);line-height:1.45}
+.highlights p{margin-bottom:8px;max-width:32em}
+.highlights button{display:flex;align-items:center;gap:10px;font-weight:700;font-size:14px;color:var(--gold);margin-top:auto;min-height:44px}
+.highlights button:hover,.credit a:hover{color:#fff}
+.highlights button svg{width:16px;height:16px}
+[dir=rtl] .highlights button svg{transform:scaleX(-1)}
+#enlarge img,.shots img{object-fit:contain}
+.credit{font-size:13px}
+.credit a{text-decoration:underline;text-underline-offset:3px}
+.beta-policy{font-size:14px;display:block;width:fit-content}
+#download h2{text-align:start}
+[dir=rtl] #download h2{text-align:right}
+#support .cta{max-width:100%;overflow-wrap:anywhere}
+@media(max-width:940px){
+ .cockpit{margin:46px auto;max-width:720px}
+ .pitch{width:100%}
+ .pitch p{max-width:30em}
+ .heroInner{min-height:auto}
+}
+@media(max-width:650px){
+ .cockpit{margin:36px auto}
+ .highlights{grid-template-columns:1fr;gap:16px;margin-top:26px}
+ .highlights article{padding-top:20px}
+ .highlights h3{margin-top:6px}
+ .hero .actions{margin-top:20px}
+}
+@media(max-width:360px){
+ .bar{gap:8px}
+ .cta,.view{font-size:12px}
+}
+[hidden]{display:none!important}
+
+:root[dir=rtl] #position{text-align:right}
+#download .cta{display:inline-flex}
+.screen[hidden]{display:none}
+@media(min-width:941px) and (max-width:1160px){nav{gap:16px}.bar{font-size:13px}}
+@media(max-width:650px){.highlights h3{font-size:22px}}
