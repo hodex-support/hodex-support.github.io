@@ -31,67 +31,42 @@ const sections=[
 const shots=[
   [
     "01",
-    "Aurora Glass dashboard",
-    "واجهة زجاج أورورا"
+    "Aurora Glass at night",
+    "زجاج أورورا ليلًا"
   ],
   [
     "02",
-    "Driving and live maps",
-    "القيادة والخرائط المباشرة"
-  ],
-  [
-    "03",
-    "Offline map regions",
-    "مناطق الخرائط دون إنترنت"
-  ],
-  [
-    "04",
-    "Adaptive media card · idle",
-    "بطاقة الوسائط دون تشغيل"
-  ],
-  [
-    "05",
-    "Smart Grid editor",
-    "محرّر الشبكة الذكية"
-  ],
-  [
-    "06",
-    "Day mode",
-    "الوضع النهاري"
-  ],
-  [
-    "06-2",
-    "Night mode",
-    "الوضع الليلي"
-  ],
-  [
-    "06-3",
-    "Strong Sun",
-    "الشمس القوية"
-  ],
-  [
-    "07",
-    "Theme preview",
-    "معاينة الثيمات"
-  ],
-  [
-    "07-2",
-    "Personal wallpaper controls",
-    "إعدادات الخلفية الشخصية"
-  ],
-  [
-    "08",
-    "Driving, Navigation, Media and Simple templates",
-    "قوالب القيادة والملاحة والوسائط والبسيط"
+    "London • Live map and 3D buildings",
+    "لندن • خريطة حية ومبانٍ ثلاثية الأبعاد"
   ],
   [
     "09",
-    "Screensaver",
-    "شاشة التوقف"
+    "Drive screen • Analog gauges",
+    "شاشة القيادة • عدادات العقارب"
+  ],
+  [
+    "06",
+    "Daytime dashboard",
+    "الواجهة النهارية"
+  ],
+  [
+    "05",
+    "Smart Grid",
+    "الشبكة الذكية"
+  ],
+  [
+    "03",
+    "London • Saved map",
+    "لندن • خريطة محفوظة"
+  ],
+  [
+    "08",
+    "Settings",
+    "الإعدادات"
   ],
   [
     "10",
-    "Privacy & data",
+    "Privacy and data",
     "الخصوصية والبيانات"
   ]
 ];
@@ -134,7 +109,7 @@ const strip=$('.shots'), preview=$('#enlarge'), mainImage=$('#enlarge img');
 const thumbnails=Array.from(strip.querySelectorAll('button'));
 let index=0;
 function shotURL(file,mini=false){
- return 'assets/drive34/'+(mini?'thumbs/':'')+(ar()?'ar':'en')+'/'+file+'.webp';
+ return 'assets/drive34/'+(mini?'thumbs/':'')+(ar()?'ar':'en')+'/'+file+'.webp?v=rc2';
 }
 function localizeAlbum(){
  thumbnails.forEach((button,i)=>button.querySelector('img').src=shotURL(shots[i][0],true));
