@@ -19,50 +19,50 @@ const faq=[
 ['Why request notification access?','لماذا يطلب الوصول إلى الإشعارات؟','It supports notification counts and controls for compatible media sessions. You can skip it or revoke access in Android settings.','لعرض عدد الإشعارات والتحكم في مشغّلات الوسائط المتوافقة. يمكنك تخطّي الإذن أو إلغاؤه من إعدادات أندرويد.'],
 ['Can I customize the dashboard?','هل يمكن تخصيص الواجهة؟','Long press a card to edit its size and position. Open Appearance & themes in Settings to choose colors and wallpapers.','اضغط مطولًا على البطاقة لتغيير حجمها وموضعها. من الإعدادات، افتح المظهر والثيمات لاختيار الألوان والخلفيات.'],
 ['How do I set HO Drive as my home app?','كيف أعيّن HO Drive واجهة رئيسية؟','In Android settings, go to Apps, then Default apps, then Home app. Choose HO Drive. Menu names and availability vary by device.','في إعدادات أندرويد، افتح التطبيقات ثم التطبيقات الافتراضية ثم تطبيق الشاشة الرئيسية واختر HO Drive. تختلف المسميات وإتاحة الخيار حسب الجهاز.'],
-['How do I restore my settings?','كيف أستعيد إعداداتي؟','Open Settings, then System & updates and select a saved backup to restore. You can also choose Restore backup on the welcome screen.','افتح الإعدادات ثم النظام والتحديثات واختر نسخة محفوظة لاستعادتها. يمكنك أيضًا اختيار استعادة نسخة احتياطية من شاشة الترحيب.'],
+['How do I restore my settings?','كيف أستعيد إعداداتي؟','Open Settings, then Privacy & data → Backup & restore and select a saved backup to restore. You can also choose Restore backup on the welcome screen.','افتح الإعدادات ثم الخصوصية والبيانات ثم النسخ الاحتياطي والاستعادة واختر نسخة محفوظة لاستعادتها. يمكنك أيضًا اختيار استعادة نسخة احتياطية من شاشة الترحيب.'],
 ['How can I get help?','كيف أتواصل مع الدعم؟','Email hodex.support@gmail.com with your device model, app version and a description of the problem.','راسلنا على hodex.support@gmail.com مع ذكر طراز الشاشة وإصدار التطبيق ووصف المشكلة.']
 ];
 const sections=[
  ['01','Aurora Glass','زجاج أورورا','Pair a personal wallpaper with glass cards. Adjust tint, contrast, blur and transparency separately.','اختر صورة شخصية خلف البطاقات الزجاجية واضبط الصبغة والتباين والضبابية والشفافية كلًّا على حدة.'],
  ['05','Smart Grid','الشبكة الذكية','Long press to resize a card. Give a map a full page or keep it beside your media controls. Undo changes before saving.','اضغط مطولًا لتغيير حجم البطاقة. خصّص صفحة كاملة للخريطة أو ضعها بجوار الوسائط. يمكنك التراجع قبل الحفظ.'],
  ['03','Offline maps','الخرائط دون إنترنت','Save a region before your trip. View the downloaded area and search locally offline. Connect to update it or delete it from your device at any time.','نزّل منطقة قبل الرحلة لعرضها والبحث محليًا دون اتصال. اتصل بالإنترنت لتحديثها أو احذفها من جهازك في أي وقت.'],
- ['10','Privacy center','مركز الخصوصية','Open Privacy & data to review permissions and optional services. Choose which features can use location or connect online.','افتح الخصوصية والبيانات لمراجعة الأذونات والخدمات الاختيارية. اختر الميزات التي تستخدم الموقع أو تتصل بالإنترنت.']
+ ['10','Privacy center','مركز الخصوصية','Open Privacy & data to review optional services. Manage Android permissions in System & app. Choose which features can use location or connect online.','افتح الخصوصية والبيانات لمراجعة الخدمات الاختيارية، وأدر أذونات أندرويد من النظام والتطبيق. اختر الميزات التي تستخدم الموقع أو تتصل بالإنترنت.']
 ];
 const shots=[
   [
     "01",
-    "Aurora Glass at night",
-    "زجاج أورورا ليلًا"
+    "London at night • 3D map, media and speed",
+    "لندن ليلًا • خريطة ثلاثية الأبعاد ووسائط وسرعة"
   ],
   [
     "02",
-    "London • Live map and 3D buildings",
-    "لندن • خريطة حية ومبانٍ ثلاثية الأبعاد"
+    "London by day • Aurora Glass and 3D buildings",
+    "لندن نهارًا • زجاج أورورا ومبانٍ ثلاثية الأبعاد"
   ],
   [
     "09",
-    "Drive screen • Analog gauges",
-    "شاشة القيادة • عدادات العقارب"
-  ],
-  [
-    "06",
-    "Daytime dashboard",
-    "الواجهة النهارية"
-  ],
-  [
-    "05",
-    "Smart Grid",
-    "الشبكة الذكية"
-  ],
-  [
-    "03",
-    "London • Saved map",
-    "لندن • خريطة محفوظة"
+    "Night Drive • gauges and blurred background",
+    "القيادة الليلية • عدادات وخلفية ضبابية"
   ],
   [
     "08",
-    "Settings",
-    "الإعدادات"
+    "Settings • ten categories",
+    "الإعدادات • عشرة أقسام"
+  ],
+  [
+    "04",
+    "System and app settings",
+    "إعدادات النظام والتطبيق"
+  ],
+  [
+    "05",
+    "Smart Grid card editor",
+    "محرر بطاقات الشبكة الذكية"
+  ],
+  [
+    "03",
+    "London • offline map",
+    "لندن • خريطة دون إنترنت"
   ],
   [
     "10",
@@ -109,10 +109,10 @@ const strip=$('.shots'), preview=$('#enlarge'), mainImage=$('#enlarge img');
 const thumbnails=Array.from(strip.querySelectorAll('button'));
 let index=0;
 function shotURL(file,mini=false){
- return 'assets/drive34/'+(mini?'thumbs/':'')+(ar()?'ar':'en')+'/'+file+'.webp?v=rc2';
+ return 'assets/drive34/'+(mini?'thumbs/':'')+(ar()?'ar':'en')+'/'+file+'.webp?v=rc3';
 }
 function localizeAlbum(){
- thumbnails.forEach((button,i)=>button.querySelector('img').src=shotURL(shots[i][0],true));
+ thumbnails.forEach((button,i)=>{const img=button.querySelector('img');img.src=shotURL(shots[i][0],true);img.alt=shots[i][ar()?2:1]});
  $('#back-shot').setAttribute('aria-label',ar()?'الصورة السابقة':'Previous screenshot');
  $('#forward-shot').setAttribute('aria-label',ar()?'الصورة التالية':'Next screenshot');
  display(index);
